@@ -257,7 +257,7 @@
  "https://lapig-ufg.github.io/observatorio-ia/?item=documento-cne-cp-parecer-15-2026#item": {
   "titulo": "Resolução CNE/CP nº 1/2026",
   "tipo": "Abriu o documento",
-  "edicao": "IA na educação brasileira"
+  "edicao": "IA na pesquisa e no ensino"
  },
  "https://drive.google.com/file/d/1fnq7F2oIsrEtgSSmKknfFpWA80D3Udpo/view": {
   "titulo": "Diretrizes de IA na educação brasileira",
@@ -268,5 +268,35 @@
   "titulo": "Novas regras da IA nas escolas",
   "tipo": "Ouviu a análise em áudio",
   "edicao": "IA na educação brasileira"
+ },
+ "https://pesquisa.in.gov.br/imprensa/servlet/INPDFViewer?jornal=600&pagina=1&data=18/11/2026&captchafield=firstAccess": {
+  "titulo": "Portaria CNPq nº 3.004/2026",
+  "tipo": "Abriu o documento",
+  "edicao": "IA na pesquisa e no ensino"
+ },
+ "https://drive.google.com/file/d/1LWnSH0xonnHMDB1-XuGaspggNciwu1C4/view": {
+  "titulo": "Portaria CNPq nº 3.004/2026",
+  "tipo": "Abriu o documento",
+  "edicao": "IA na pesquisa e no ensino"
+ },
+ "https://drive.google.com/file/d/1QIekZMgybBVzZkaYGpQY4ZdkIsSuw-ud/view": {
+  "titulo": "Guia prático: IA na pesquisa científica",
+  "tipo": "Viu a apresentação",
+  "edicao": "IA na pesquisa e no ensino"
+ },
+ "https://mecnormas.mec.gov.br/pesquisa/detalhar/15979": {
+  "titulo": "Resolução CNE/CP nº 1/2026",
+  "tipo": "Abriu o documento",
+  "edicao": "IA na pesquisa e no ensino"
+ },
+ "https://eos.org/opinions/seven-ways-to-use-llms-in-the-earth-and-space-sciences/": {
+  "titulo": "Seven Ways to Use LLMs in the Earth and Space Sciences",
+  "tipo": "Abriu o documento",
+  "edicao": "IA na pesquisa e no ensino"
+ },
+ "https://drive.google.com/file/d/1IFDhg_KEOEeP2UK0twbCASNxUgGT1Wik/view": {
+  "titulo": "Regras de IA na educação e ciência",
+  "tipo": "Ouviu a análise em áudio",
+  "edicao": "IA na pesquisa e no ensino"
  }
 }

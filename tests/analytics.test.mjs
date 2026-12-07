@@ -80,9 +80,11 @@ test('parallel reports and pagination stay within five active calls and recover 
  assert.equal(reportUsage(client).requests,33);
 });
 
-test('lesson materials from the Observatório are accepted and unknown kinds still fail',()=>{
+test('lesson and panorama materials from the Observatório are accepted and unknown kinds still fail',()=>{
  const manifest=validateManifest({schemaVersion:1,edition:'Do neurônio ao campus',startsOn:'2026-10-31',materials:[{href:'https://lapig-ufg.github.io/observatorio-ia/por-dentro-da-ia/redes-neurais/',title:'Rede neural',kind:'lesson'},{href:'https://lapig-ufg.github.io/observatorio-ia/#levantamentos/ia-propria',title:'IA própria',kind:'survey'}]});
  const links=mergeMaterials({},manifest);
  assert.equal(links['https://lapig-ufg.github.io/observatorio-ia/por-dentro-da-ia/redes-neurais/'].tipo,'Abriu a aula interativa');
+ const panorama=validateManifest({schemaVersion:1,edition:'Retrospectiva IA 2026',startsOn:'2026-12-06',materials:[{href:'https://lapig-ufg.github.io/observatorio-ia/#panorama?retrospectiva',title:'Explorar os gráficos do Panorama',kind:'panorama'}]});
+ assert.equal(mergeMaterials({},panorama)['https://lapig-ufg.github.io/observatorio-ia/#panorama?retrospectiva'].tipo,'Explorou os gráficos do Panorama');
  assert.throws(()=>validateManifest({...manifest,materials:[{href:'https://example.org/x',title:'X',kind:'unknown'}]}),/inválido/);
 });

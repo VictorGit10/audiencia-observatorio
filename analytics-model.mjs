@@ -70,7 +70,7 @@ export function actionLabel(name, legacy = {}) {
 }
 
 // Must match the kinds accepted by observatorio-ia/scripts/analytics-manifest.mjs.
-export const MATERIAL_KINDS = ['audio', 'presentation', 'document', 'survey', 'lesson'];
+export const MATERIAL_KINDS = ['audio', 'presentation', 'document', 'survey', 'lesson', 'panorama'];
 export function validateManifest(value) {
   if (value?.schemaVersion !== 1 || !value.edition || !/^\d{4}-\d{2}-\d{2}$/.test(value.startsOn) || !value.materials?.length) throw Error('Manifesto de audiência ausente ou inválido');
   const seen = new Set();
@@ -80,7 +80,7 @@ export function validateManifest(value) {
   }
   return value;
 }
-export const MATERIAL_LABELS = {audio:'Ouviu a análise em áudio',presentation:'Viu a apresentação',document:'Abriu o documento',survey:'Explorou o levantamento',lesson:'Abriu a aula interativa'};
+export const MATERIAL_LABELS = {audio:'Ouviu a análise em áudio',presentation:'Viu a apresentação',document:'Abriu o documento',survey:'Explorou o levantamento',lesson:'Abriu a aula interativa',panorama:'Explorou os gráficos do Panorama'};
 export function mergeMaterials(previous, manifest) {
   const links = {...previous};
   for (const item of manifest.materials) links[item.href] = {titulo:item.title,tipo:MATERIAL_LABELS[item.kind],edicao:manifest.edition};

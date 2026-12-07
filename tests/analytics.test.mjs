@@ -30,6 +30,7 @@ test('old and bilingual routes consolidate, while newly introduced custom events
  assert.equal(actionLabel('new_future_custom_event'),'Outras interações no site');
  assert.equal(actionLabel('page_view'),null);
  assert.equal(actionLabel('open_course_agent'),'Abriu o curso “Do chat ao agente”');
+ assert.equal(actionLabel('open_earth_observation_exam'),'Abriu a prova prática de IA na Observação da Terra');
  assert.equal(sectionLabel('Do chat ao agente','/observatorio-ia/do-chat-ao-agente/'),'Curso: início');
  assert.equal(sectionLabel('Do chat ao agente','/observatorio-ia/do-chat-ao-agente'),'Curso: início');
  assert.equal(sectionLabel('Do chat ao agente','/observatorio-ia/do-chat-ao-agente/index.html'),'Curso: início');
@@ -42,6 +43,7 @@ test('old and bilingual routes consolidate, while newly introduced custom events
  assert.equal(sectionLabel('Redes neurais - Por dentro da IA','/observatorio-ia/por-dentro-da-ia/redes-neurais/'),'Aula: Redes neurais');
  assert.equal(sectionLabel('Transformers - Por dentro da IA','/observatorio-ia/por-dentro-da-ia/transformers/'),'Aula: Transformers');
  assert.equal(sectionLabel('Por dentro da IA - Aulas interativas','/observatorio-ia/por-dentro-da-ia/'),'Aula: Por dentro da IA');
+ assert.equal(sectionLabel('Prova final · Entendendo e Usando IA para o Processo e Análise de Dados de Observação da Terra','/observatorio-ia/por-dentro-da-ia/prova-observacao-da-terra/'),'Prova: IA na Observação da Terra');
 });
 
 test('current material metadata repairs generic labels without removing past editions',()=>{

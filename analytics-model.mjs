@@ -13,6 +13,7 @@ function courseSection(path) {
 export function sectionLabel(title, path = '') {
   const course = courseSection(path);
   if (course) return course;
+  if (path.includes('/por-dentro-da-ia/prova-observacao-da-terra')) return 'Prova: IA na Observação da Terra';
   if (path.includes('/por-dentro-da-ia/redes-neurais')) return 'Aula: Redes neurais';
   if (path.includes('/por-dentro-da-ia/transformers')) return 'Aula: Transformers';
   if (path.includes('/por-dentro-da-ia/')) return 'Aula: Por dentro da IA';
@@ -45,6 +46,7 @@ export const NEW_ACTIONS = {
   nav_home: 'Voltou à página inicial', nav_about: 'Foi para Sobre o Observatório',
   nav_featured: 'Foi para o destaque da semana', nav_experiences: 'Foi para as experiências interativas',
   open_course_agent: 'Abriu o curso “Do chat ao agente”',
+  open_earth_observation_exam: 'Abriu a prova prática de IA na Observação da Terra',
   search_from_hero: 'Pesquisou no acervo', clear_search: 'Limpou a busca', refresh_catalog: 'Atualizou o acervo',
   retry_load: 'Tentou carregar o acervo novamente', view_all_empty: 'Abriu o acervo completo após uma busca',
   survey_tab: 'Trocou de aba no levantamento', survey_download: 'Baixou dados do levantamento',

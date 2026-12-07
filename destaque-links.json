@@ -298,5 +298,25 @@
   "titulo": "Regras de IA na educação e ciência",
   "tipo": "Ouviu a análise em áudio",
   "edicao": "IA na pesquisa e no ensino"
+ },
+ "https://drive.google.com/file/d/1aoCpePe2_taST5z83PEbUaegnBjRTC5S/view": {
+  "titulo": "Ler a retrospectiva (PDF)",
+  "tipo": "Abriu o documento",
+  "edicao": "Retrospectiva IA 2026"
+ },
+ "https://lapig-ufg.github.io/observatorio-ia/#panorama?retrospectiva": {
+  "titulo": "Explorar os gráficos do Panorama",
+  "tipo": "Explorou os gráficos do Panorama",
+  "edicao": "Retrospectiva IA 2026"
+ },
+ "https://drive.google.com/file/d/1LOfr_rFcIDjp9yyQLBhRFiw5Ot1bC0FG/view": {
+  "titulo": "Ver a apresentação (12 slides)",
+  "tipo": "Viu a apresentação",
+  "edicao": "Retrospectiva IA 2026"
+ },
+ "https://drive.google.com/file/d/1zWtY4ZLJPxaRMn3SKddFDcq47EkMIM8O/view": {
+  "titulo": "Ouvir o podcast (17 min)",
+  "tipo": "Ouviu a análise em áudio",
+  "edicao": "Retrospectiva IA 2026"
  }
 }

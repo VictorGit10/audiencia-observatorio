@@ -1,45 +1,30 @@
 {
   "schemaVersion": 1,
-  "edition": "IA na pesquisa e no ensino",
-  "startsOn": "2026-11-28",
+  "edition": "Retrospectiva IA 2026",
+  "startsOn": "2026-12-06",
   "editionAliases": [
-    "AI in research and education"
+    "AI in 2026: A Year in Review"
   ],
   "materials": [
     {
-      "title": "Portaria CNPq nº 3.004/2026",
+      "title": "Ler a retrospectiva (PDF)",
       "kind": "document",
-      "href": "https://pesquisa.in.gov.br/imprensa/servlet/INPDFViewer?jornal=600&pagina=1&data=18/11/2026&captchafield=firstAccess"
+      "href": "https://drive.google.com/file/d/1aoCpePe2_taST5z83PEbUaegnBjRTC5S/view"
     },
     {
-      "title": "Portaria CNPq nº 3.004/2026",
-      "kind": "document",
-      "href": "https://drive.google.com/file/d/1LWnSH0xonnHMDB1-XuGaspggNciwu1C4/view"
+      "title": "Explorar os gráficos do Panorama",
+      "kind": "panorama",
+      "href": "https://lapig-ufg.github.io/observatorio-ia/#panorama?retrospectiva"
     },
     {
-      "title": "Guia prático: IA na pesquisa científica",
+      "title": "Ver a apresentação (12 slides)",
       "kind": "presentation",
-      "href": "https://drive.google.com/file/d/1QIekZMgybBVzZkaYGpQY4ZdkIsSuw-ud/view"
+      "href": "https://drive.google.com/file/d/1LOfr_rFcIDjp9yyQLBhRFiw5Ot1bC0FG/view"
     },
     {
-      "title": "Resolução CNE/CP nº 1/2026",
-      "kind": "document",
-      "href": "https://mecnormas.mec.gov.br/pesquisa/detalhar/15979"
-    },
-    {
-      "title": "Resolução CNE/CP nº 1/2026",
-      "kind": "document",
-      "href": "https://lapig-ufg.github.io/observatorio-ia/?item=documento-cne-cp-parecer-15-2026#item"
-    },
-    {
-      "title": "Seven Ways to Use LLMs in the Earth and Space Sciences",
-      "kind": "document",
-      "href": "https://eos.org/opinions/seven-ways-to-use-llms-in-the-earth-and-space-sciences/"
-    },
-    {
-      "title": "Regras de IA na educação e ciência",
+      "title": "Ouvir o podcast (17 min)",
       "kind": "audio",
-      "href": "https://drive.google.com/file/d/1IFDhg_KEOEeP2UK0twbCASNxUgGT1Wik/view"
+      "href": "https://drive.google.com/file/d/1zWtY4ZLJPxaRMn3SKddFDcq47EkMIM8O/view"
     }
   ]
 }

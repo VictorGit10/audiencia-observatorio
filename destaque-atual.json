@@ -1,30 +1,20 @@
 {
   "schemaVersion": 1,
-  "edition": "Retrospectiva IA 2026",
-  "startsOn": "2026-12-06",
+  "edition": "Guia de campo para usar LLMs no trabalho analítico",
+  "startsOn": "2026-12-19",
   "editionAliases": [
-    "AI in 2026: A Year in Review"
+    "A field guide to using LLMs in analytical work"
   ],
   "materials": [
     {
-      "title": "Ler a retrospectiva (PDF)",
+      "title": "Ler o guia de Mário Barroso",
       "kind": "document",
-      "href": "https://drive.google.com/file/d/1aoCpePe2_taST5z83PEbUaegnBjRTC5S/view"
+      "href": "https://barroso2501.github.io/guia-llm-conservacao/"
     },
     {
-      "title": "Explorar os gráficos do Panorama",
-      "kind": "panorama",
-      "href": "https://lapig-ufg.github.io/observatorio-ia/#panorama?retrospectiva"
-    },
-    {
-      "title": "Ver a apresentação (12 slides)",
-      "kind": "presentation",
-      "href": "https://drive.google.com/file/d/1LOfr_rFcIDjp9yyQLBhRFiw5Ot1bC0FG/view"
-    },
-    {
-      "title": "Ouvir o podcast (17 min)",
-      "kind": "audio",
-      "href": "https://drive.google.com/file/d/1zWtY4ZLJPxaRMn3SKddFDcq47EkMIM8O/view"
+      "title": "Ler a Portaria CAPES nº 494 (PDF)",
+      "kind": "document",
+      "href": "https://www.gov.br/capes/pt-br/centrais-de-conteudo/documentos/portaria-ia-capes.pdf/@@display-file/file"
     }
   ]
 }

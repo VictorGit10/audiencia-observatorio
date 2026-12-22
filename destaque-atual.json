@@ -1,20 +1,50 @@
 {
   "schemaVersion": 1,
-  "edition": "Guia de campo para usar LLMs no trabalho analítico",
-  "startsOn": "2026-12-19",
+  "edition": "Quando a IA opera seu computador, o que você autoriza?",
+  "startsOn": "2027-01-10",
   "editionAliases": [
-    "A field guide to using LLMs in analytical work"
+    "When AI operates your computer, what are you authorizing?"
   ],
   "materials": [
     {
-      "title": "Ler o guia de Mário Barroso",
+      "title": "Ver a tela, clicar e digitar",
       "kind": "document",
-      "href": "https://barroso2501.github.io/guia-llm-conservacao/"
+      "href": "https://help.openai.com/en/articles/20001745-using-skydive-on-mac-and-windows"
     },
     {
-      "title": "Ler a Portaria CAPES nº 494 (PDF)",
+      "title": "Ver a tela, clicar e digitar",
       "kind": "document",
-      "href": "https://www.gov.br/capes/pt-br/centrais-de-conteudo/documentos/portaria-ia-capes.pdf/@@display-file/file"
+      "href": "https://www.ibm.com/think/podcasts/mixture-of-experts/openai-skydive-gpt-6-3-astra-ai-agent-security"
+    },
+    {
+      "title": "Um mapa, três decisões",
+      "kind": "document",
+      "href": "https://csrc.nist.gov/glossary/term/least_privilege"
+    },
+    {
+      "title": "Um mapa, três decisões",
+      "kind": "document",
+      "href": "https://www.nist.gov/blogs/cybersecurity-insights/back-future-why-agentic-ai-needs-strong-identity-foundation"
+    },
+    {
+      "title": "Parar a tarefa e conferir o que já aconteceu",
+      "kind": "document",
+      "href": "https://www.youtube.com/watch?v=yvkDQRxMd84&t=1577s"
+    },
+    {
+      "title": "Quando a IA age no mundo real",
+      "kind": "panorama",
+      "href": "https://lapig-ufg.github.io/observatorio-ia/#panorama?retrospectiva"
+    },
+    {
+      "title": "Ouvir Quando a IA age no mundo real (17min16s)",
+      "kind": "audio",
+      "href": "https://drive.google.com/file/d/1zWtY4ZLJPxaRMn3SKddFDcq47EkMIM8O/view"
+    },
+    {
+      "title": "Assistir ao episódio do Mixture of Experts (em inglês)",
+      "kind": "document",
+      "href": "https://www.youtube.com/watch?v=yvkDQRxMd84"
     }
   ]
 }

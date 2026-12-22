@@ -305,9 +305,9 @@
   "edicao": "Retrospectiva IA 2026"
  },
  "https://lapig-ufg.github.io/observatorio-ia/#panorama?retrospectiva": {
-  "titulo": "Explorar os gráficos do Panorama",
+  "titulo": "Quando a IA age no mundo real",
   "tipo": "Explorou os gráficos do Panorama",
-  "edicao": "Retrospectiva IA 2026"
+  "edicao": "Quando a IA opera seu computador, o que você autoriza?"
  },
  "https://drive.google.com/file/d/1LOfr_rFcIDjp9yyQLBhRFiw5Ot1bC0FG/view": {
   "titulo": "Ver a apresentação (12 slides)",
@@ -315,9 +315,9 @@
   "edicao": "Retrospectiva IA 2026"
  },
  "https://drive.google.com/file/d/1zWtY4ZLJPxaRMn3SKddFDcq47EkMIM8O/view": {
-  "titulo": "Ouvir o podcast (17 min)",
+  "titulo": "Ouvir Quando a IA age no mundo real (17min16s)",
   "tipo": "Ouviu a análise em áudio",
-  "edicao": "Retrospectiva IA 2026"
+  "edicao": "Quando a IA opera seu computador, o que você autoriza?"
  },
  "https://barroso2501.github.io/guia-llm-conservacao/": {
   "titulo": "Ler o guia de Mário Barroso",
@@ -328,5 +328,35 @@
   "titulo": "Ler a Portaria CAPES nº 494 (PDF)",
   "tipo": "Abriu o documento",
   "edicao": "Guia de campo para usar LLMs no trabalho analítico"
+ },
+ "https://help.openai.com/en/articles/20001745-using-skydive-on-mac-and-windows": {
+  "titulo": "Ver a tela, clicar e digitar",
+  "tipo": "Abriu o documento",
+  "edicao": "Quando a IA opera seu computador, o que você autoriza?"
+ },
+ "https://www.ibm.com/think/podcasts/mixture-of-experts/openai-skydive-gpt-6-3-astra-ai-agent-security": {
+  "titulo": "Ver a tela, clicar e digitar",
+  "tipo": "Abriu o documento",
+  "edicao": "Quando a IA opera seu computador, o que você autoriza?"
+ },
+ "https://csrc.nist.gov/glossary/term/least_privilege": {
+  "titulo": "Um mapa, três decisões",
+  "tipo": "Abriu o documento",
+  "edicao": "Quando a IA opera seu computador, o que você autoriza?"
+ },
+ "https://www.nist.gov/blogs/cybersecurity-insights/back-future-why-agentic-ai-needs-strong-identity-foundation": {
+  "titulo": "Um mapa, três decisões",
+  "tipo": "Abriu o documento",
+  "edicao": "Quando a IA opera seu computador, o que você autoriza?"
+ },
+ "https://www.youtube.com/watch?v=yvkDQRxMd84&t=1577s": {
+  "titulo": "Parar a tarefa e conferir o que já aconteceu",
+  "tipo": "Abriu o documento",
+  "edicao": "Quando a IA opera seu computador, o que você autoriza?"
+ },
+ "https://www.youtube.com/watch?v=yvkDQRxMd84": {
+  "titulo": "Assistir ao episódio do Mixture of Experts (em inglês)",
+  "tipo": "Abriu o documento",
+  "edicao": "Quando a IA opera seu computador, o que você autoriza?"
  }
 }
